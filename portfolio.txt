@@ -1,0 +1,3 @@
+Stock Portfolio Tracker Report
+--------------------------------
+Total Portfolio Investment: ₹800
